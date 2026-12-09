@@ -9,6 +9,10 @@ and share different things and one document cannot honestly describe both.
 * [Terms of Service](./prank-master/terms-of-service)
 * [Submission Agreement](./prank-master/submission-agreement)
 
+## FlashTrap - Prank Games
+
+* [Privacy Policy](./prank-games/privacy-policy)
+
 ## FlashTrap: Broken Screen Prank
 
 * [Privacy Policy](./privacy-policy)
