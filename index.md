@@ -12,6 +12,8 @@ and share different things and one document cannot honestly describe both.
 ## FlashTrap - Prank Games
 
 * [Privacy Policy](./prank-games/privacy-policy)
+* [Terms of Service](./prank-games/terms-of-service)
+* [Submission Agreement](./prank-games/submission-agreement)
 
 ## FlashTrap: Broken Screen Prank
 
